@@ -38,7 +38,8 @@
 
 ### Concrete Improvement Suggestions
 1. **Second-Order (Trigram) HMM:** Extending transitions to $P(t_i \mid t_{i-2}, t_{i-1})$ captures longer Amharic SOV syntactic patterns.
-2. **Morphological Segmentation (e.g., HornMorpho):** Stripping proclitics (`በ-`, `ለ-`, `የ-`) and subject/object suffixes before HMM tagging dramatically reduces `<UNK>` sparsity.
+2. **Morphological Segmentation (e.g., HornMorpho):** Stripping proclitics (`በ-`, `ለ-`, `የ-`) and subject/object suffixes before HMM tagging dramatically reduces `<UNK>` spar
+sity.
 3. **Discriminative Sequence Models (CRF / BiLSTM-CRF):** Incorporating character n-gram features handles unseen inflected Amharic words far better than generative emissions.
 =======
 # Task 7: Error Analysis
